@@ -6,4 +6,4 @@ Se parte de un proyecto ya desarrollado, y se pretende realizar una ampliación 
 * [Point](https://github.com/rrocamar/IWVG.SwC.RamonRoca/wiki/Point#point) -  maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades
 * [User](https://github.com/rrocamar/IWVG.SwC.RamonRoca/wiki/Clase-User#user) - almacena un identificador, el nombre y apellido, controlando el formato del mismo y mostrando diferentes representaciones
 * [DecimalCollection](https://github.com/rrocamar/IWVG.SwC.RamonRoca/wiki/Clase-DecimalCollection#decimalcollection) - maneja una colección de valores decimales de tipo double
-* [Fraction] - maneja fracciones matemáticas
+* [Fraction](https://github.com/rrocamar/IWVG.SwC.RamonRoca/wiki/Clase-Fraction#fraction) - maneja fracciones matemáticas
