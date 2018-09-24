@@ -12,8 +12,9 @@ Clase que representa un punto en el espacio euclídeo de dos dimensiones.
 * devuelve la coordenada X.
 #### public int getY()
 * devuelve la coordenada Y.
-#### public double distance(Point point)
-* Recibe un punto por parámetro y devuelve la distancia entre los dos puntos. La fórmula para calcular la distancia entre dos puntos es:
-\begin{equation*}
-	\sqrt{k}
-\end{equation*}
+#### public int getQuadrant() - devuelve un entero con el cuadrante en el que se encuentra el punto.
+* Devuelve 0 si está en el origen de coordenadas o sobre alguno de los ejes. (La coordenada x o y son iguales a 0)
+* Devuelve 1 si está en el primer cuadrante (La coordenada x e y son positivos ambas).
+* Devuelve 2 si está en el segundo cuadrante (La coordenada x es negativa y la coordenada y positiva).
+* Devuelve 3 si está en el tercer cuadrante (Las coordenadas x e y son negativas ambas).
+* Devuelve 4 si está en el cuarto cuadrante (La coordenada x es positiva y la coordenada y negativa).
