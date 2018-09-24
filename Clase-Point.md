@@ -15,5 +15,5 @@ Clase que representa un punto en el espacio euclídeo de dos dimensiones.
 #### public double distance(Point point)
 * Recibe un punto por parámetro y devuelve la distancia entre los dos puntos. La fórmula para calcular la distancia entre dos puntos es:
 \begin{equation*}
-\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
+	\sqrt{k}
 \end{equation*}
